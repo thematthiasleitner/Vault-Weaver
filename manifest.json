@@ -1,0 +1,10 @@
+{
+  "id": "vault-weaver",
+  "name": "Vault Weaver",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "Incrementally builds a semantic concept network from your vault using a local LLM (Ollama / LM Studio).",
+  "author": "Matthias",
+  "authorUrl": "https://github.com/thematthiasleitner",
+  "isDesktopOnly": true
+}
